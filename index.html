@@ -1,0 +1,826 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hamdan Fauzi | Data Scientist</title>
+    <link rel="stylesheet" href="dist/output.css" />
+    <style>
+      @media (max-width: 1023px) {
+        .hero-photo {
+          margin-top: 5rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header Start -->
+    <header
+      class="bg-transparent absolute top-0 left-0 w-full flex items-center z-10"
+    >
+      <div class="container">
+        <div class="flex items-center justify-between relative">
+          <div class="px-4">
+            <a href="#home" class="font-bold text-xl text-primary block py-6"
+              >Hamdan Fauzi</a
+            >
+          </div>
+          <div class="flex items-center px-4">
+            <button
+              id="hamburger"
+              name="hamburger"
+              type="button"
+              class="block absolute right-4 lg:hidden"
+            >
+              <span
+                class="hamburger-line transition duration-300 ease-in-out origin-top-left"
+              ></span>
+              <span
+                class="hamburger-line transition duration-300 ease-in-out"
+              ></span>
+              <span
+                class="hamburger-line transition duration-300 ease-in-out origin-bottom-left"
+              ></span>
+            </button>
+            <nav
+              id="nav-menu"
+              class="hidden absolute py-5 bg-white shadow-lg rounded-lg max-w-[250px] w-full right-4 top-full lg:block lg:static lg:bg-transparent lg:max-w-full lg:shadow-none lg:rounded-none"
+            >
+              <ul class="block lg:flex">
+                <li class="group">
+                  <a
+                    href="#home"
+                    class="text-base text-dark py-2 mx-5 flex group-hover:text-primary"
+                    >Beranda</a
+                  >
+                </li>
+                <li class="group">
+                  <a
+                    href="#about"
+                    class="text-base text-dark py-2 mx-5 flex group-hover:text-primary"
+                    >Tentang Saya</a
+                  >
+                </li>
+                <li class="group">
+                  <a
+                    href="#portofolio"
+                    class="text-base text-dark py-2 mx-5 flex group-hover:text-primary"
+                    >Portofolio</a
+                  >
+                </li>
+                <li class="group">
+                  <a
+                    href="#clients"
+                    class="text-base text-dark py-2 mx-5 flex group-hover:text-primary"
+                    >Keahlian</a
+                  >
+                </li>
+                <li class="group">
+                  <a
+                    href="#blog"
+                    class="text-base text-dark py-2 mx-5 flex group-hover:text-primary"
+                    >Blog</a
+                  >
+                </li>
+                <li class="group">
+                  <a
+                    href="#contact"
+                    class="text-base text-dark py-2 mx-5 flex group-hover:text-primary"
+                    >Kontak</a
+                  >
+                </li>
+              </ul>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- Header End -->
+
+    <!-- Hero Section Start -->
+    <section id="home" class="min-h-screen flex items-center pt-28 pb-16">
+      <div class="container">
+        <div class="flex flex-wrap">
+          <div class="w-full self-center px-4 lg:w-1/2">
+            <h1 class="text-base font-semibold text-primary md:text-xl">
+              Halo Semua 👋, Saya
+              <span class="block font-bold text-dark text-4xl mt-1 lg:text-5xl"
+                >Hamdan Fauzi</span
+              >
+            </h1>
+            <h2 class="font-medium text-secondary text-lg mb-5 lg:text-2xl">
+              Data Scientist |<span class="text-dark">
+                AI & Machine Learning</span
+              >
+            </h2>
+            <p class="font-medium text-secondary mb-10 leading-relaxed">
+              Saya mengembangkan model Machine Learning dan Computer Vision,
+              mulai dari pembersihan data, ekstraksi fitur, hingga optimasi
+              model. Proyek terakhir saya adalah Klasifikasi Jenis Batu Akik
+              Menggunakan SVM dengan kombinasi fitur HSV dan GLCM mendapatkan
+              akurasi sebesar 86,67%
+            </p>
+            <a
+              href="#portofolio"
+              class="inline-block text-base font-semibold text-white bg-primary py-3 px-8 rounded-full hover:shadow-lg hover:opacity-80 transition duration-300 ease-out"
+              >Lihat Portofolio</a
+            >
+          </div>
+          <div class="w-full self-center px-4 mt-10 lg:mt-0 lg:w-1/2">
+            <div class="hero-photo" style="position: relative">
+              <div
+                class="mx-auto"
+                style="
+                  position: relative;
+                  width: 340px;
+                  max-width: 100%;
+                  height: 350px;
+                "
+              >
+                <svg
+                  style="
+                    position: absolute;
+                    top: 0;
+                    left: 0;
+                    width: 100%;
+                    height: 100%;
+                    filter: drop-shadow(0 20px 25px rgba(0, 0, 0, 0.15));
+                  "
+                  viewBox="28 32 145 148"
+                  preserveAspectRatio="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  aria-hidden="true"
+                >
+                  <defs>
+                    <linearGradient id="blobGrad" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="#34d399" />
+                      <stop offset="100%" stop-color="#059669" />
+                    </linearGradient>
+                  </defs>
+                  <path
+                    fill="url(#blobGrad)"
+                    d="M61.3,-47.8C75.3,-31.3,79.7,-6.1,75.1,18.3C70.4,42.6,56.7,66,36,76.8C15.2,87.6,-12.6,85.7,-33,73.8C-53.3,61.9,-66.3,40,-72.5,15.7C-78.7,-8.6,-78.1,-35.2,-64.9,-51.5C-51.7,-67.8,-25.9,-73.7,-1.1,-72.8C23.6,-71.9,47.3,-64.2,61.3,-47.8Z"
+                    transform="translate(100 100) scale(0.9)"
+                  />
+                </svg>
+                <img
+                  src="dist/img/hamdan2.png"
+                  alt="Hamdan Fauzi"
+                  style="
+                    position: absolute;
+                    bottom: 0;
+                    left: 50%;
+                    transform: translateX(-50%);
+                    width: 300px;
+                    max-width: none;
+                    height: auto;
+                    clip-path: inset(-120px 0 0 0 round 0 0 150px 150px);
+                  "
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Hero Section End -->
+
+    <!-- About Section Start -->
+    <section id="about" class="pt-36 pb-32">
+      <div class="container">
+        <div class="flex flex-wrap">
+          <div class="w-full px-4 mb-10 lg:w-1/2">
+            <h4 class="font-bold uppercase text-primary text-lg mb-3">
+              Tentang Saya
+            </h4>
+            <h2 class="font-bold text-dark text-3xl mb-5 max-w-md lg:text-4xl">
+              Data Scientist
+            </h2>
+            <p
+              class="font-medium text-base text-secondary max-w-xl mb-4 lg:text-lg"
+            >
+              Saya Hamdan Fauzi, Data Scientist yang berfokus pada Artificial
+              Intelligence dan Machine Learning. Latar belakang saya di bidang
+              pengembangan sistem dan web membentuk pemahaman yang kuat dalam
+              merancang solusi berbasis teknologi, yang kemudian saya perdalam
+              ke ranah sains data melalui proyek klasifikasi citra dan analisis
+              sentimen.
+            </p>
+            <p class="font-medium text-base text-secondary max-w-xl lg:text-lg">
+              Dalam setiap proyek, saya mengutamakan ketelitian pada data,
+              kejelasan metodologi, dan evaluasi model yang menyeluruh. Sebagai
+              bagian dari proses belajar, saya juga menulis artikel teknis
+              seputar machine learning dan desain sistem informasi.
+            </p>
+          </div>
+          <div class="w-full px-4 lg:w-1/2">
+            <h3
+              class="font-semibold text-dark text-2xl mb-6 lg:text-3xl lg:pt-10"
+            >
+              Fokus Keahlian
+            </h3>
+
+            <div class="grid gap-4 sm:grid-cols-2">
+              <div
+                class="bg-white border border-gray-200 rounded-xl shadow-md p-5"
+              >
+                <div class="w-10 h-1 bg-primary rounded-full mb-3"></div>
+                <h4 class="font-semibold text-dark text-lg mb-1">
+                  Machine Learning
+                </h4>
+                <p class="font-medium text-secondary text-sm">
+                  Klasifikasi dengan SVM dan perbandingan model, dioptimalkan
+                  dengan GridSearchCV.
+                </p>
+              </div>
+
+              <div
+                class="bg-white border border-gray-200 rounded-xl shadow-md p-5"
+              >
+                <div class="w-10 h-1 bg-primary rounded-full mb-3"></div>
+                <h4 class="font-semibold text-dark text-lg mb-1">
+                  Computer Vision
+                </h4>
+                <p class="font-medium text-secondary text-sm">
+                  Pengolahan citra dengan OpenCV dan ekstraksi fitur tekstur
+                  GLCM.
+                </p>
+              </div>
+
+              <div
+                class="bg-white border border-gray-200 rounded-xl shadow-md p-5"
+              >
+                <div class="w-10 h-1 bg-primary rounded-full mb-3"></div>
+                <h4 class="font-semibold text-dark text-lg mb-1">
+                  Analisis Data
+                </h4>
+                <p class="font-medium text-secondary text-sm">
+                  Pengolahan dan visualisasi data menggunakan Pandas, NumPy, dan
+                  Seaborn.
+                </p>
+              </div>
+
+              <div
+                class="bg-white border border-gray-200 rounded-xl shadow-md p-5"
+              >
+                <div class="w-10 h-1 bg-primary rounded-full mb-3"></div>
+                <h4 class="font-semibold text-dark text-lg mb-1">
+                  Pengembangan Web
+                </h4>
+                <p class="font-medium text-secondary text-sm">
+                  Membangun aplikasi web dengan Laravel, PHP, dan MySQL.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- About Section End -->
+
+    <!-- Portofolio Section Start -->
+    <section id="portofolio" class="pt-36 pb-16 bg-gray-100">
+      <div class="container">
+        <div class="w-full px-4">
+          <div class="max-w-xl mx-auto text-center mb-16">
+            <h4
+              class="font-semibold text-lg text-primary mb-2 sm:text-4xl lg:text-5xl"
+            >
+              Portofolio
+            </h4>
+            <p class="font-medium text-md text-secondary md:text-lg">
+              Proyek Machine Learning yang pernah saya kerjakan
+            </p>
+          </div>
+        </div>
+        <div
+          class="w-full px-4 flex flex-wrap justify-center xl:w-10/12 xl:mx-auto"
+        >
+          <div class="mb-12 p4">
+            <div class="rounded-md shadow-md overflow-hidden">
+              <img
+                src="dist/img/projek1.png"
+                alt="Gemstone Classification"
+                width="w-full"
+              />
+              <div class="p-4">
+                <h3 class="font-semibold text-xl text-dark mt-5 mb-3">
+                  Klasifikasi Batu Akik Menggunakan Machine Learning
+                </h3>
+                <p class="font-medium text-base text-secondary">
+                  Mengembangkan model klasifikasi jenis batu akik hijau
+                  menggunakan algoritma Support Vector Machine (SVM) dengan
+                  memanfaatkan 450 citra dari tiga jenis batu akik. Melakukan
+                  preprocessing citra dan ekstraksi fitur warna menggunakan HSV
+                  serta fitur tekstur menggunakan Gray Level Co-occurrence
+                  Matrix (GLCM). Mengimplementasikan StandardScaler dan
+                  GridSearchCV untuk mengoptimalkan parameter model, sehingga
+                  memperoleh akurasi pengujian sebesar 86,67%.
+                </p>
+                <a
+                  href="https://bit.ly/gemstone-classification"
+                  target="_blank"
+                  class="inline-block mt-4 mb-3 font-medium text-sm text-white bg-primary py-2 px-4 rounded-lg hover:opacity-80"
+                  >Lihat Selengkapnya</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="mb-12 p4">
+            <div class="rounded-md shadow-md overflow-hidden">
+              <img
+                src="dist/img/projek2.png"
+                alt="Brain Tumor Classification"
+                width="w-full"
+              />
+              <div class="p-4">
+                <h3 class="font-semibold text-xl text-dark mt-5 mb-3">
+                  Klasifikasi Tumor Otak Menggunakan Machine Learning
+                </h3>
+                <p class="font-medium text-base text-secondary">
+                  Mengembangkan model klasifikasi tumor otak berdasarkan 3.762
+                  citra Magnetic Resonance Imaging (MRI) melalui tahapan data
+                  cleaning, penghapusan duplikasi, dan preprocessing citra.
+                  Melakukan ekstraksi fitur statistik dan tekstur menggunakan
+                  GLCM serta membandingkan beberapa algoritma Machine Learning
+                  untuk memperoleh performa terbaik. Mengoptimalkan algoritma
+                  Support Vector Machine (SVM) dengan kernel Radial Basis
+                  Function (RBF) menggunakan GridSearchCV, sehingga menghasilkan
+                  akurasi pengujian sebesar 99,05% dan nilai ROC-AUC sebesar
+                  0,9996.
+                </p>
+                <a
+                  href="https://colab.research.google.com/drive/1Nf-b781HPOVyrGYahSCPF5L0W5NYmUda?usp=sharing"
+                  target="_blank"
+                  class="inline-block mt-4 mb-3 font-medium text-sm text-white bg-primary py-2 px-4 rounded-lg hover:opacity-80"
+                  >Lihat Selengkapnya</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="mb-12 p4">
+            <div class="rounded-md shadow-md overflow-hidden">
+              <img
+                src="dist/img/projek3.png"
+                alt="Prediksi Berlayar"
+                width="w-full"
+              />
+              <div class="p-4">
+                <h3 class="font-semibold text-xl text-dark mt-5 mb-3">
+                  Prediksi Keberangkatan Nelayan
+                </h3>
+                <p class="font-medium text-base text-secondary">
+                  Mengembangkan model klasifikasi menggunakan algoritma Decision
+                  Tree untuk memprediksi keputusan nelayan dalam menentukan
+                  kelayakan berlayar berdasarkan kondisi cuaca dan faktor
+                  teknis. Melakukan preprocessing data kategorikal menggunakan
+                  Label Encoding serta menerapkan analisis Entropy dan
+                  Information Gain untuk mengidentifikasi fitur yang paling
+                  berpengaruh terhadap hasil prediksi.
+                </p>
+                <a
+                  href="https://bit.ly/prediksi-berlayar45UfRIg"
+                  target="_blank"
+                  class="inline-block mt-4 mb-3 font-medium text-sm text-white bg-primary py-2 px-4 rounded-lg hover:opacity-80"
+                  >Lihat Selengkapnya</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="mb-12 p4">
+            <div class="rounded-md shadow-md overflow-hidden">
+              <img
+                src="dist/img/projek4.png"
+                alt="Analisis Sentimen"
+                width="w-full"
+              />
+              <div class="p-4">
+                <h3 class="font-semibold text-xl text-dark mt-5 mb-3">
+                  Analisis Sentimen Pada Platform X
+                </h3>
+                <p class="font-medium text-base text-secondary">
+                  Melakukan analisis sentimen terhadap data Twitter/X yang
+                  dikumpulkan menggunakan kata kunci "Prabowo", dengan tahapan
+                  data collection, preprocessing teks, dan pelabelan sentimen
+                  secara manual. Menerapkan ekstraksi fitur menggunakan Term
+                  Frequency-Inverse Document Frequency (TF-IDF) dengan kombinasi
+                  unigram dan bigram. Membandingkan performa algoritma Linear
+                  Support Vector Machine, Logistic Regression, dan Naive Bayes,
+                  dengan Linear SVM memperoleh hasil terbaik pada data
+                  non-template, yaitu akurasi sebesar 82,4% dan F1-macro sebesar
+                  0,74.
+                </p>
+                <a
+                  href="https://colab.research.google.com/drive/1pmVuel2BvIqhUaf5cbhn_7ecMkLNiv1Y?usp=sharing"
+                  target="_blank"
+                  class="inline-block mt-4 mb-3 font-medium text-sm text-white bg-primary py-2 px-4 rounded-lg hover:opacity-80"
+                  >Lihat Selengkapnya</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Portofolio Section End -->
+
+    <!-- Clients Section Start -->
+    <section id="clients" class="pt-36 pb-32 bg-gray-700">
+      <div class="container">
+        <div class="w-full px4">
+          <div class="mx-auto text-center mb-16">
+            <h4
+              class="font-semibold text-3xl text-primary mb-2 sm:text-4xl lg:text-5xl"
+            >
+              Skill dan Tools
+            </h4>
+            <h2
+              class="font-bold text-white text-3xl mb-4 sm:text-4xl lg:text-5xl"
+            >
+              Teknologi yang Saya Gunakan
+            </h2>
+            <p class="font-medium text-md text-secondary md:text-lg">
+              Bahasa pemrograman, library, dan tools yang saya gunakan untuk
+              mengolah data, membangun model, dan mengembangkan aplikasi.
+            </p>
+          </div>
+        </div>
+        <div class="w-full px4">
+          <div class="flex flex-wrap items-center justify-center">
+            <a
+              href="#"
+              class="max-w-[120px] mx-4 my-4 grayscale opacity-60 transition duration-500 hover:grayscale-0 hover:opacity-100 lg:mx-6 xl:mx-8"
+            >
+              <img src="dist/logo/python.svg" alt="Python" />
+            </a>
+            <a
+              href="#"
+              class="max-w-[120px] mx-4 my-4 grayscale opacity-60 transition duration-500 hover:grayscale-0 hover:opacity-100 lg:mx-6 xl:mx-8"
+            >
+              <img src="dist/logo/pandas.svg" alt="Pandas" class="w-28" />
+            </a>
+            <a
+              href="#"
+              class="max-w-[120px] mx-4 my-4 grayscale opacity-60 transition duration-500 hover:grayscale-0 hover:opacity-100 lg:mx-6 xl:mx-8"
+            >
+              <img src="dist/logo/numpy.svg" alt="Numpy" class="w-28" />
+            </a>
+            <a
+              href="#"
+              class="max-w-[120px] mx-4 my-4 grayscale opacity-60 transition duration-500 hover:grayscale-0 hover:opacity-100 lg:mx-6 xl:mx-8"
+            >
+              <img src="dist/logo/opencv.svg" alt="OpenCV" class="w-28" />
+            </a>
+            <a
+              href="#"
+              class="max-w-[120px] mx-4 my-4 grayscale opacity-60 transition duration-500 hover:grayscale-0 hover:opacity-100 lg:mx-6 xl:mx-8"
+            >
+              <img src="dist/logo/colab.svg" alt="Google Colab" class="w-28" />
+            </a>
+            <a
+              href="#"
+              class="max-w-[120px] mx-4 my-4 grayscale opacity-60 transition duration-500 hover:grayscale-0 hover:opacity-100 lg:mx-6 xl:mx-8"
+            >
+              <img
+                src="dist/logo/vscode.svg"
+                alt="Visual Studio Code"
+                class="w-28"
+              />
+            </a>
+            <a
+              href="#"
+              class="max-w-[120px] mx-4 my-4 grayscale opacity-60 transition duration-500 hover:grayscale-0 hover:opacity-100 lg:mx-6 xl:mx-8"
+            >
+              <img src="dist/logo/css.svg" alt="CSS" />
+            </a>
+            <a
+              href="#"
+              class="max-w-[120px] mx-4 my-4 grayscale opacity-60 transition duration-500 hover:grayscale-0 hover:opacity-100 lg:mx-6 xl:mx-8"
+            >
+              <img src="dist/logo/html.svg" alt="HTML" />
+            </a>
+            <a
+              href="#"
+              class="max-w-[120px] mx-4 my-4 grayscale opacity-60 transition duration-500 hover:grayscale-0 hover:opacity-100 lg:mx-6 xl:mx-8"
+            >
+              <img src="dist/logo/laravel.svg" alt="Laravel" />
+            </a>
+            <a
+              href="#"
+              class="max-w-[120px] mx-4 my-4 grayscale opacity-60 transition duration-500 hover:grayscale-0 hover:opacity-100 lg:mx-6 xl:mx-8"
+            >
+              <img src="dist/logo/mysql.svg" alt="MySQL" />
+            </a>
+            <a
+              href="#"
+              class="max-w-[120px] mx-4 my-4 grayscale opacity-60 transition duration-500 hover:grayscale-0 hover:opacity-100 lg:mx-6 xl:mx-8"
+            >
+              <img src="dist/logo/php.svg" alt="PHP" />
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Clients Section End -->
+
+    <!-- Blog Section Start -->
+    <section id="blog" class="pt-36 pb-32 bg-gray-100">
+      <div class="container">
+        <div class="w-full px-4">
+          <div class="max-w-xl mx-auto text-center mb-16">
+            <h4
+              class="font-semibold text-lg text-primary mb-2 sm:text-4xl lg:text-5xl"
+            >
+              Blog
+            </h4>
+            <p class="font-medium text-md text-secondary md:text-lg">
+              Catatan dan artikel saya seputar machine learning serta desain
+              sistem informasi.
+            </p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap">
+          <div class="w-full px-4 mb-10 lg:w-1/2 xl:w-1/3">
+            <div
+              class="bg-white rounded-xl overflow-hidden shadow-lg h-full flex flex-col"
+            >
+              <img
+                src="dist/img/blog1.png"
+                alt="Penerapan Algoritma Machine Learning"
+                class="w-full h-56 object-cover object-top"
+              />
+              <div class="py-8 px-6 flex flex-col flex-1">
+                <h3
+                  class="mb-3 font-semibold text-dark text-xl line-clamp-2 min-h-[3.5rem]"
+                >
+                  Penerapan Algoritma Machine Learning
+                </h3>
+                <p
+                  class="font-medium text-secondary text-base mb-6 line-clamp-4"
+                >
+                  Teknologi machine learning (ML) adalah mesin yang dikembangkan
+                  untuk bisa belajar dengan sendirinya tanpa arahan dari
+                  penggunanya. Pembelajaran mesin dikembangkan berdasarkan
+                  disiplin ilmu lainnya seperti statistika, matematika dan data
+                  mining sehingga mesin dapat belajar dengan menganalisa data
+                  tanpa perlu di program ulang atau diperintah.
+                </p>
+                <a
+                  href="https://medium.com/@fauzihamdan329/penerapan-algoritma-machine-learning-pada-visualisasi-data-bc510d258aa8"
+                  target="_blank"
+                  class="inline-block mt-auto self-start font-medium text-sm text-white bg-primary py-2 px-4 rounded-lg hover:opacity-80"
+                  >Baca Selengkapnya</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="w-full px-4 mb-10 lg:w-1/2 xl:w-1/3">
+            <div
+              class="bg-white rounded-xl overflow-hidden shadow-lg h-full flex flex-col"
+            >
+              <img
+                src="dist/img/blog2.png"
+                alt="UCD"
+                class="w-full h-56 object-cover object-top"
+              />
+              <div class="py-8 px-6 flex flex-col flex-1">
+                <h3
+                  class="mb-3 font-semibold text-dark text-xl line-clamp-2 min-h-[3.5rem]"
+                >
+                  User Centered Design
+                </h3>
+                <p
+                  class="font-medium text-secondary text-base mb-6 line-clamp-4"
+                >
+                  User Centered Design (UCD) adalah metode desain yang berfokus
+                  pada kebutuhan pengguna. Dalam sistem informasi, User Centered
+                  Design merupakan bagian dari SDLC (Systems Development Life
+                  Cycle), sehingga desain aplikasi yang dikembangkan melalui UCD
+                  akan lebih optimal dan fokus pada kebutuhan end-user, sehingga
+                  harapannya aplikasi akan mengikuti perkembangan dan kebutuhan
+                  user dan user tidak perlu mengubah perilakunya untuk
+                  menggunakan aplikasi.
+                </p>
+                <a
+                  href="https://medium.com/@fauzihamdan329/user-centered-design-ucd-cdf4719ebd96"
+                  target="_blank"
+                  class="inline-block mt-auto self-start font-medium text-sm text-white bg-primary py-2 px-4 rounded-lg hover:opacity-80"
+                  >Baca Selengkapnya</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="w-full px-4 mb-10 lg:w-1/2 xl:w-1/3">
+            <div
+              class="bg-white rounded-xl overflow-hidden shadow-lg h-full flex flex-col"
+            >
+              <img
+                src="dist/img/blog3.png"
+                alt="GDD"
+                class="w-full h-56 object-cover object-top"
+              />
+              <div class="py-8 px-6 flex flex-col flex-1">
+                <h3
+                  class="mb-3 font-semibold text-dark text-xl line-clamp-2 min-h-[3.5rem]"
+                >
+                  Goal Directed Design
+                </h3>
+                <p
+                  class="font-medium text-secondary text-base mb-6 line-clamp-4"
+                >
+                  Goal Directed Design adalah pendekatan yang melibatkan
+                  pengguna yang ditargetkan dalam desain system yang akan
+                  mendukung tujuan pengguna (Jones,et.al., 2017). Goal Directed
+                  Design memiliki 3 manfaat utama yaitu peningkatan kualitas
+                  produk, mengurangi waktu pengembangan yang mengarah pada
+                  pengurangan biaya dan mengurangi kompleksitas sistem dengan
+                  mengurangi waktu yang dihabiskan untuk menjelaskan masalah
+                  sistem dan bagaimana sistem benar-benar dapat membantu
+                  pengguna.
+                </p>
+                <a
+                  href="https://medium.com/@fauzihamdan329/goal-directed-design-eeb98b96b355"
+                  target="_blank"
+                  class="inline-block mt-auto self-start font-medium text-sm text-white bg-primary py-2 px-4 rounded-lg hover:opacity-80"
+                  >Baca Selengkapnya</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Blog Section End -->
+
+    <!-- Contact Section Start -->
+    <section id="contact" class="pt-20 pb-32">
+      <div class="container">
+        <div class="w-full px-4">
+          <!-- Banner ajakan -->
+          <div
+            class="bg-primary rounded-3xl text-center px-6 py-12 lg:py-16 mb-10"
+          >
+            <h4 class="font-semibold text-3xl text-white mb-2">Kontak</h4>
+            <h2 class="font-bold text-white text-3xl mb-4 lg:text-4xl">
+              Tertarik berkolaborasi atau punya proyek data?
+            </h2>
+            <p
+              class="font-medium text-white text-base max-w-xl mx-auto mb-8 lg:text-lg"
+            >
+              Saya terbuka untuk magang, proyek, dan diskusi seputar data
+              science dan machine learning.
+            </p>
+            <div class="flex flex-wrap items-center justify-center gap-4">
+              <a
+                href="mailto:fauzihamdan329@gmail.com"
+                class="inline-block font-semibold text-base text-primary bg-white py-3 px-8 rounded-full hover:opacity-90"
+                >Kirim Email</a
+              >
+            </div>
+          </div>
+
+          <!-- Kartu kontak -->
+          <div class="grid gap-6 md:grid-cols-3">
+            <!-- Email -->
+            <a
+              href="mailto:fauzihamdan329@gmail.com"
+              class="block bg-white border border-gray-200 rounded-2xl shadow-md p-6 text-center hover:shadow-lg transition duration-300"
+            >
+              <div
+                class="w-12 h-12 mx-auto mb-4 rounded-full bg-primary text-white flex items-center justify-center"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75"
+                  />
+                </svg>
+              </div>
+              <h3 class="font-semibold text-dark text-xl mb-1">Email</h3>
+              <p class="font-medium text-secondary text-base">
+                fauzihamdan329@gmail.com
+              </p>
+            </a>
+
+            <!-- LinkedIn -->
+            <a
+              href="https://linkedin.com/in/hamdan-fauzi-0a5822362"
+              target="_blank"
+              class="block bg-white border border-gray-200 rounded-2xl shadow-md p-6 text-center hover:shadow-lg transition duration-300"
+            >
+              <div
+                class="w-12 h-12 mx-auto mb-4 rounded-full bg-primary text-white flex items-center justify-center"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="22"
+                  height="22"
+                  fill="currentColor"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"
+                  />
+                </svg>
+              </div>
+              <h3 class="font-semibold text-dark text-xl mb-1">LinkedIn</h3>
+              <p class="font-medium text-secondary text-base">Hamdan Fauzi</p>
+            </a>
+
+            <!-- GitHub -->
+            <a
+              href="https://github.com/hamdan-666"
+              target="_blank"
+              class="block bg-white border border-gray-200 rounded-2xl shadow-md p-6 text-center hover:shadow-lg transition duration-300"
+            >
+              <div
+                class="w-12 h-12 mx-auto mb-4 rounded-full bg-primary text-white flex items-center justify-center"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  fill="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"
+                  />
+                </svg>
+              </div>
+              <h3 class="font-semibold text-dark text-xl mb-1">GitHub</h3>
+              <p class="font-medium text-secondary text-base">@hamdan-666</p>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Contact Section End -->
+
+    <!-- Footer Section Start -->
+    <footer class="bg-dark pt-5 pb-5">
+      <div class="flex flex-wrap">
+        <div class="w-full px-4 text-center">
+          <h3 class="font-semibold text-xl text-white mb-5">Tautan</h3>
+          <ul class="flex flex-wrap justify-center gap-x-6 text-gray-300">
+            <li>
+              <a
+                href="#home"
+                class="inline-block text-base hover:text-primary mb-3"
+                >Beranda</a
+              >
+            </li>
+            <li>
+              <a
+                href="#about"
+                class="inline-block text-base hover:text-primary mb-3"
+                >Tentang Saya</a
+              >
+            </li>
+            <li>
+              <a
+                href="#portofolio"
+                class="inline-block text-base hover:text-primary mb-3"
+                >Portofolio</a
+              >
+            </li>
+            <li>
+              <a
+                href="#clients"
+                class="inline-block text-base hover:text-primary mb-3"
+                >Keahlian</a
+              >
+            </li>
+            <li>
+              <a
+                href="#blog"
+                class="inline-block text-base hover:text-primary mb-3"
+                >Blog</a
+              >
+            </li>
+            <li>
+              <a
+                href="#contact"
+                class="inline-block text-base hover:text-primary mb-3"
+                >Kontak</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+    <!-- Footer Section End -->
+
+    <script src="dist/js/script.js"></script>
+  </body>
+</html>
